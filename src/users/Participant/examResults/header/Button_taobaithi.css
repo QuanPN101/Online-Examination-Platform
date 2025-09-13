@@ -1,0 +1,25 @@
+.btn_taodethi{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 50px;
+    border-radius: 7px;
+    background-color: rgba(159, 220, 253, 1);
+    gap: 12px;
+    cursor: pointer;
+}
+.btn_taodethi:hover{
+    background-color: rgb(93, 198, 255);
+}
+.img_taodethi{
+    width: 14px;
+    height: 14px;
+}
+.text_taodethi{
+    margin: 0;
+    font-size: 14px;
+    color: rgba(130, 117, 117, 1);
+}
+  

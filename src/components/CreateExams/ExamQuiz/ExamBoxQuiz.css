@@ -1,0 +1,67 @@
+/* QuizNavigation.css */
+
+.navigation-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100vh;
+    position: relative;
+    padding-right: 50px;
+    margin-left: 50px;
+    margin-right: -40px;
+}
+
+.question-index {
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+}
+
+.index-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+}
+
+.index-item {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background-color: #ccc;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.index-item.correct {
+    background-color: #4CAF50; /* Màu xanh */
+}
+
+.index-item.wrong {
+    background-color: #F44336; /* Màu đỏ */
+}
+
+.index-item.current {
+    background-color: #2196F3; /* Màu xanh dương nhạt */
+}
+
+.next-button {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.next-button span {
+    font-size: 20px;
+}

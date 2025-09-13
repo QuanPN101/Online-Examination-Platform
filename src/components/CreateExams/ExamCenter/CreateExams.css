@@ -1,0 +1,95 @@
+.quiz-container {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .question h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .question h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .question p {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .option input {
+    margin-right: 10px;
+  }
+  
+  .option.selected {
+    background-color: #009999;
+    color: white;
+  }
+  
+  .navigation-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  
+  .prev-btn, .next-btn {
+    background-color: #009999;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .prev-btn:hover, .next-btn:hover {
+    background-color: #007777;
+  }
+  .quiz-container h2{
+    padding: 15%  0% 5%;
+  }
+  .option input {
+    display: none; /* Ẩn input radio */
+  }
+  
+  .option {
+    position: relative;
+    padding-left: 30px; /* Tạo khoảng trống cho custom radio */
+  }
+ .question{
+  /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    height: 100vh; 
+    /* padding: 20px; */
+    /* border: 1px solid #ccc; */
+    border-radius: 8px;
+    text-align: center;
+    /* margin: 200px 0 100px; */
+    padding: 5%;
+ }
+ 
+  
+  
+  

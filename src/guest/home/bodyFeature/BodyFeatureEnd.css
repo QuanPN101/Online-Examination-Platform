@@ -1,0 +1,39 @@
+.card-feature-2{
+    margin-top: 300px;
+}
+.card-img-right-3{
+    float: right;
+    margin-right: 100px;
+}
+.card-body-feature-2{
+    margin-left: 100px;
+    padding-top: 100px;
+}
+.card-title-feature-2{
+    color: rgba(33, 34, 54, 1);
+    font-size: 40px;
+    font-weight: 400;
+    text-align: left;
+    padding-top: 0;
+}
+.card-text-feature-2{
+    font-size: 35px;
+    text-align: left;
+    padding-right: 100px;
+    font-weight: 400;
+}
+.btn-feature-2{
+    margin-top: 50px;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: larger;
+    background-color: rgba(204, 204, 204, 1);
+    color: rgba(40, 142, 160, 1);
+    margin-left: 150px;
+    position: absolute;
+    text-decoration: none;
+}
+.btn-feature-2:hover{
+    background-color: rgb(187, 185, 185);
+    color:rgba(40, 142, 160, 1);
+}

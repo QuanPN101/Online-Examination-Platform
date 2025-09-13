@@ -1,0 +1,72 @@
+.dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dialog-content {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.text_h2{
+  color: black;
+  font-family: 'Numans', sans-serif;
+}
+.text_btn{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.close-btn {
+  background-color: rgb(255, 255, 255);
+  border: none;
+  padding: 8px;
+  color: black;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+
+}
+
+.container_dialog {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 10px;
+
+}
+
+.qzExam, .qzPrac, .qzMini, .qzServay{
+  background-color: white;
+  border: 1px solid #D1D1D1;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+  width: 250px;
+  height: 150px;
+}
+
+.text_h1{
+  margin: 0;
+  font-size: 20px;
+  color: rgb(255, 43, 43);
+}
+.text_p{
+  margin-top: 10px;
+  font-size: 16px;
+  color: black;
+}
+.container_link{
+  text-decoration: none;
+}

@@ -1,0 +1,18 @@
+.container_header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    /* flex: 1; */
+    height: 14vh;
+    gap: 123px;
+    font-family: 'Numans', sans-serif;
+    box-shadow: 10px 0px 15px rgba(0, 0, 0, 0.1);
+    background-color: aliceblue;
+}
+.img_logo{
+    width: 270px;
+    height: 60px;
+    cursor: pointer;
+}

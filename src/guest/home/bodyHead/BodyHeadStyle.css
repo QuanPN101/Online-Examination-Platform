@@ -1,0 +1,60 @@
+@font-face {
+    font-family: 'Numans';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/numans/v15/SlGRmQmGupYAfH84ZhIh.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+.image-fluid{
+    width: 550px;
+    height: 100%;
+}
+.card-1{
+    width: 600px;
+    height: 600px;
+    margin-left: 150px;
+    border: none;
+}
+.card-body{
+    border: 0px;
+}
+.body-first{
+    display: flex;
+    margin-top: 50px;
+    margin-left: 100px;
+    border: none;
+}
+.Item_1{
+    text-align: left;
+    padding: 20px;
+    margin: 20px 40px;
+    font-weight: 400;
+    font-size: 30px;
+}
+.card-text-7{
+    text-align: left;
+    font-size: 25px;
+    font-style: italic;
+    margin-left: 10px;
+}
+.card-title-6{
+    margin-top: 60px;
+    color: rgba(44, 56, 120, 1);
+    font-size: 50px;
+    text-align: left;
+    text-shadow: 1px 1px;
+}
+.btn-control-2{
+    margin-top: 50px;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: larger;
+    background-color: rgb(40, 143, 160);
+    color: white;
+    text-decoration: none;
+}
+.btn-control-2:hover{
+    background-color: rgb(24, 108, 122);
+    color: white;
+}

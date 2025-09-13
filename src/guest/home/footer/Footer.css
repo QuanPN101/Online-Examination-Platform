@@ -1,0 +1,98 @@
+.footer-all{
+    margin: 100px 100px 0 100px;
+    padding: 0;
+
+}
+.footer-1{
+    width: 300px;
+    height: 200px;
+    padding: 0;
+    display: inline-block;
+
+}
+.footer-2{
+    width: 300px;
+    height: 200px;
+    padding: 0;
+    display: inline-block;
+    margin-left: 30px;
+
+}
+.footer-3{
+    width: 300px;
+    height: 200px;
+    padding: 0;
+    display: inline-block;
+    margin-left: 30px;
+
+    
+}
+.footer-4{
+    width: 320px;
+    height: 200px;
+    padding: 0;
+    display: inline-block;
+    margin-left: 30px;
+
+}
+.a-contac{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+
+}
+.a-contac-one-1{
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+
+}
+.a-contac-two{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+}
+.a-contac-two-1{
+    color: black;
+    text-decoration: none;
+    display: flex;
+}
+.a-contac-three{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+}
+.a-contac-three-1{
+    color: black;
+    text-decoration: none;
+    display: flex;
+}
+.img-footer{
+    width: 350px;
+    height: 100px;
+}
+.h4-footer{
+    text-align: center;
+    margin-top: 20px;
+}
+.a-footer{
+    color: black;
+    text-decoration: none;
+    margin-left: 60px;
+}
+.img-pay1{
+    width: 50px;
+    height: 50px;
+    margin-left: 80px;
+    margin-top: 20px;
+}
+.img-pay2{
+    width: 50px;
+    height: 50px;
+    float: right;
+    margin-top: 20px;
+    margin-right: 100px;
+}

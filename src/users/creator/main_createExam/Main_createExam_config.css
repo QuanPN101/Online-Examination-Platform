@@ -1,0 +1,65 @@
+.container_config{
+    display: flex;
+    flex-direction: row;
+    padding: 0 20px 20px;
+}
+
+.config_left{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.config_question{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 70%;
+}
+.time_setup{
+    display: flex;
+    flex-direction: column;
+}
+.time_exam{
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+}
+.config_right{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+.dang_nhap-gian_lan{
+    display: flex;
+    flex-direction: row;
+    width: 70%;
+    gap: 10px;
+}
+.text_time{
+    font-size: 20px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input_time {
+    /* display: block; */
+    background-color: #EEEEEE;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 16px;
+    color: #000000;
+    /* font-weight: bold; */
+    /* width: 100%; */
+}
+.input_time::placeholder{
+    color: #a1a1a1;
+}
+.label_time{
+    font-size: 16px;
+    /* font-weight: bold; */
+    display: block; /* Đảm bảo label chiếm toàn bộ chiều rộng */
+}

@@ -1,0 +1,49 @@
+.main_item{
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    padding-top: 0;
+    gap: 20px;
+}
+
+.main_item_left{
+    width: 50%;
+}
+
+.main_item_right{
+    width: 50%;
+}
+input{
+    font-size: 16px; /* Kích thước chữ lớn */
+    line-height: 1.5; /* Đảm bảo văn bản căn chỉnh theo dòng */
+    padding: 10px; /* Thêm khoảng cách để chữ không sát với viền */
+    box-sizing: border-box; /* Đảm bảo padding không làm tăng kích thước của ô */
+}
+
+.form_mota{
+    margin-top: 15px;
+    width: 70%;
+}
+.label_mota{
+    font-size: 20px;
+    font-weight: bold;
+    display: block; /* Đảm bảo label chiếm toàn bộ chiều rộng */
+}
+.mota{
+    display: flex;
+    height: 44vh;    
+    margin-top: 5px;
+    width: 100%;
+    font-size: 16px;
+    box-sizing: border-box;
+    padding: 10px;
+    background-color: #EEEEEE;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    border: none;
+    outline: none;
+    color: #000000;
+}
+.mota:focus{
+    border: none;
+}

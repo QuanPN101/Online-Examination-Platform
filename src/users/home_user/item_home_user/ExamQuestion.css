@@ -1,0 +1,31 @@
+.main_content_m {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2px; 
+    overflow-y: auto; 
+    background-color: white;
+    gap: 15px;
+    
+}
+.list_new{
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    border: 1px solid #D1D1D1;
+    padding: 15px;
+    white-space: nowrap;
+    height: 100%;
+}
+.new{
+    display: flex;
+    flex-direction: row;
+    gap: 18px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+}
+.text_list{
+    margin-top: 0;
+    color: black;
+    font-size: 20px;
+    font-family: 'Numans', sans-serif;
+}

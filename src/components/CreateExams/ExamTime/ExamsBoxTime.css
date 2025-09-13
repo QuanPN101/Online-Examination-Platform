@@ -1,0 +1,46 @@
+/* QuizCard.css */
+
+.box-time {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    position: relative;
+    margin: 10vh;
+
+}
+
+.info-box {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.quiz-mode {
+    margin-bottom: 20px;
+}
+
+.quiz-time {
+    font-weight: bold;
+}
+
+.next-button {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.next-button span {
+    font-size: 20px;
+}

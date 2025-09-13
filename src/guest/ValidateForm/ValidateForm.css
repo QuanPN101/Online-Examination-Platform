@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f9f9f9;
+}
+
+.register-box {
+    background-color: #f3f3f3;
+    padding: 20px 40px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.register-box h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.register-box h3 {
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #555;
+}
+
+.register-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.register-box input[type="text"],
+.register-box input[type="tel"],
+.register-box input[type="email"]
+{
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.register-box .password-field {
+    position: relative;
+}
+
+.register-box .password-field input {
+    width: calc(100% - 30px);
+    display: inline-block;
+}
+
+.register-box .password-field span {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.register-box button {
+    background-color: #339999;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.register-box button:hover {
+    background-color: #2d8888;
+}
+
+.register-box a {
+    color: #ff0000;
+    text-decoration: none;
+}
+.register-box input[type="password"] 
+{
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.main_login{
+    display: flex;
+    flex-direction: column;
+}
+
+.password-field {
+    position: relative;
+}
+
+.password-field span {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    cursor: pointer;
+    transform: translateY(-50%);
+}
+
+
+.error_1{
+    color: red;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    text-align: left;
+}

@@ -1,0 +1,138 @@
+.container_formExam{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    flex-shrink: 0; /* Ngăn chặn việc thu nhỏ container */
+    padding: 10px;
+    border: 1px solid #CBCBCB;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: 'Numans', sans-serif;
+    justify-content: space-between;
+}
+
+.img_exam{
+    height: 45%;
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: white;
+}
+.img_exam:hover{
+    transform: scale(1.05);
+}
+.img_exam_img{
+    width: 100%;
+    height: 100%;
+    border-radius: 7px 7px 0 0;
+}
+
+.name_Exam{
+    margin: 5px;
+    margin-left: 0;
+    font-size: 13px;
+    color: #EB7777;
+}
+.name_UserCreateExam{
+    margin: 5px;
+    margin-left: 0;
+    font-size: 13px;
+    color: #666363;
+}
+.time_createExam{
+    margin: 5px;
+    margin-left: 0;
+    font-size: 10px;
+    color: #928B8B;
+    font-weight: bold;
+}
+
+.infor_exam{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 2px;
+    height: 24px;
+}
+
+.user_visits{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 0;
+    gap: 2px;
+    color: #928B8B;
+}
+.user_visits_img{
+    width: 12px;
+    height: 12px;
+}
+.user_visits_p{
+    font-size: 10px;
+    margin: 0;
+}
+
+.user_like{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2px;
+}
+.user_like_img{
+    width: 12px;
+    height: 12px;
+}
+.user_like_p{
+    font-size: 10px;
+    margin: 0;
+    color: #928B8B;
+}
+
+.user_star{
+    display: flex;
+    flex-direction: row;
+    gap: 3px;
+    align-items: center;
+}
+.user_star_img{
+    width: 12px;
+    height: 12px;
+}
+
+.start_menu_exam{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.start_menu_exam_p{
+    font-size: 13px;
+    color: #7ab7fe;
+    cursor: pointer;
+    font-weight: bold;
+}
+.start_menu_exam_p:hover{
+    color: #1eb0ff;
+}
+
+.start_menu_exam_img{
+    width: 24px;
+    height: 24px;
+    margin: auto;
+    margin-right: 0;
+    cursor: pointer;
+    border-radius: 50%;
+}
+.start_menu_exam_img:hover{
+    background-color: #d6d6d6;
+    transition: 0.7s;
+}
+
+.name_Exam,
+.name_UserCreateExam,
+.time_createExam,
+.user_visits_p,
+.user_like_p {
+    white-space: nowrap; /* Không cho phép văn bản ngắt dòng */
+    overflow: hidden; /* Ẩn phần văn bản vượt quá chiều rộng */
+    text-overflow: ellipsis; /* Thêm dấu ba chấm nếu văn bản quá dài */
+    max-width: 100%; /* Đảm bảo văn bản không vượt quá chiều rộng của container */
+}

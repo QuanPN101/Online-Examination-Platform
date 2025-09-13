@@ -1,0 +1,55 @@
+.Info-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    width: 330px;
+    height: 400px;
+    background-color: #288EA0;
+    padding: 40px 52px;
+    margin-right: 60px;
+    margin-top: 50px;
+}
+.Title{
+    color: white;
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+.Info-list{
+    display: flex;
+    flex-direction: column;
+    align-items: start; 
+}
+.Item-icon {
+    margin-right: 20px;
+    color:white;
+    width: 15px;
+    height: 15px;
+}
+.Item-des{
+    font-size: 16px;
+    text-align: start;
+    color: white
+}
+.Info-item{
+    margin-bottom: 20px;
+    display: flex;
+}
+.Item-icon img{
+    width: 15px;
+}
+.Shape-Info{
+    display: flex;
+}
+.Shape-Info li {
+    list-style: none;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: #fff;
+    margin-right: 30px;
+}
+.span img{
+    width: 30px;
+}

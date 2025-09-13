@@ -1,0 +1,62 @@
+/* NewPassword.css */
+
+.new-password-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f7f7f7;
+}
+
+.new-password-box {
+    width: 320px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.app-title {
+    font-size: 24px;
+    color: #00796B;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.new-password-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.new-password-instructions {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.new-password-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.new-password-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #00796B;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.new-password-button:hover {
+    background-color: #005f56;
+}

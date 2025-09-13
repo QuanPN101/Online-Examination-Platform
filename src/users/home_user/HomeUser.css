@@ -1,0 +1,35 @@
+.container_home_user{
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    font-family: 'Numans', sans-serif;
+}
+
+.header_user { 
+    background-color: #333;
+    color: white;
+    text-align: center;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+.main_content_user {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2px; 
+    margin-left: 240px;
+    overflow-y: auto; 
+    padding: 20px;
+    background-color: white;
+    gap: 20px;
+}
+.sidebar_user{
+    position: fixed;
+    top: 14vh; 
+    bottom: 0;
+    left: 0;
+    z-index: 999;
+    overflow-y: auto; 
+    margin-top: 2px;
+}

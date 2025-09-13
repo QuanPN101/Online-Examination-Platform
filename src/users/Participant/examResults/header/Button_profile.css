@@ -1,0 +1,67 @@
+.form_profile{
+    display: flex;
+    background-color: white;
+    flex-direction: row;
+    align-items: center;
+    width: 150px;
+    height: 50px;
+    border: 1px solid #D1D1D1;
+    border-radius: 7px;
+    /* padding: 0 10px;  */
+    /* gap: 12px; */
+    box-sizing: border-box;
+}
+
+.img_profile {
+    display: flex;
+    cursor: pointer;
+    padding-left: 5px;
+    align-items: center;
+    transition: 0.3s;
+}
+.img_profile:hover{
+    transform: scale(1.1);
+}
+.img_profile_img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.ten_chucVu {
+    display: flex;
+    text-align: left;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 5px;
+    width: 100%;    
+}
+
+.tenDangNhap { 
+    font-size: 12px;
+    margin: 0;
+    color: black;
+    text-align: left;
+    /* height: 12px; */
+}
+
+.chucVu {
+    font-size: 10px;
+    margin: 0;
+    color: rgba(156, 156, 156, 1);
+    text-align: left;
+}
+
+.menu_profile {
+    display: flex;
+    cursor: pointer;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    text-align: right;
+    padding-right: 1px;
+}
+.menu_profile:hover{
+    background-color: #d6d6d6;
+    transition: 0.7s;
+}

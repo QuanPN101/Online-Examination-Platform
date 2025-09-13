@@ -1,0 +1,33 @@
+.profile-dialog-wrapper {
+    position: relative;
+  }
+  
+  .dialog_profile_user {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    width: 200px;
+    z-index: 2000; /* Đảm bảo đè lên header */
+  }
+  
+  .dialog-item-user {
+    padding: 10px 15px;
+    /* border-bottom: 1px solid #ddd; */
+    cursor: pointer;
+    color: #646464;
+    justify-content: left;
+    display: flex;
+    border-radius: 5px;
+    text-decoration: none;
+  }
+  
+  .dialog-item:last-child {
+    border-bottom: none;
+  }
+  
+  .dialog-item:hover {
+    background-color: #cacaca;
+  }

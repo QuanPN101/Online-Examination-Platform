@@ -1,0 +1,42 @@
+.h1-end{
+    margin: 150px 0px 0px 430px;
+    padding: 0;
+    color: rgba(44, 56, 120, 1);
+    font-size: 60px;
+    text-shadow: 1px 1px;
+}
+.card-all-bodyfooter{
+    margin: 100px 100px 0 100px;
+}
+.card-bodyfooter{
+    border: 2px solid;
+    width: 350px;
+    height: 180px;
+    margin-left: 70px;
+    border-radius: 10px;
+    display: inline-block;
+}
+.image-avatar{
+    border-radius: 50%;
+    width: 40px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.p-avatar{
+    display: inline-block;
+    margin-left: 10px;
+    font-weight: 500;
+}
+.p-avatar-1{
+    margin-left: 70px;
+    margin-top: -20px;
+    color: #716f6f;
+}
+.h5-title{
+    margin-left: 20px;
+}
+.p-date{
+    float: right;
+    margin-right: 20px;
+    color: #716f6f;
+}

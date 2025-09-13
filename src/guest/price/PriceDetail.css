@@ -1,0 +1,83 @@
+.price-two{
+    margin-top: -200px;
+}
+.button-none{
+    background-color: #76B3C7; /* Màu nền của nút */
+    color: white; /* Màu chữ */
+    padding: 10px 20px; /* Khoảng cách bên trong giữa nội dung và biên */
+    border: 1px solid black; /* Đường viền của nút */
+    border-radius: 10px; /* Góc bo tròn của nút */
+    font-size: 16px; /* Kích thước chữ */
+    font-weight: bold; /* Độ đậm của chữ */
+    cursor: pointer; /* Thay đổi con trỏ khi rê chuột lên nút */
+}
+.price-trial{
+    padding-top: 80px;
+    padding-bottom: 20px;
+}
+.feature-list {
+    border: 1px solid #ccc; /* Đường viền của khung */
+    border-radius: 8px; /* Bo tròn các góc của khung */
+    padding: 20px; /* Khoảng cách giữa nội dung và biên của khung */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); /* Tạo bóng mờ cho khung */
+    max-width: 500px; /* Đặt chiều rộng tối đa cho khung */
+    margin: 20px auto; /* Canh giữa khung trên trang */
+    background-color: white; /* Màu nền của khung */
+}
+
+.feature-list ul {
+    list-style-type: none; /* Loại bỏ ký hiệu gạch đầu dòng mặc định */
+    padding: 0; /* Loại bỏ khoảng cách thụt vào của danh sách */
+}
+
+.feature-list li {
+    display: flex; /* Sắp xếp biểu tượng và nội dung theo hàng ngang */
+    align-items: center; /* Canh giữa biểu tượng và nội dung theo chiều dọc */
+    margin-bottom: 10px; /* Khoảng cách giữa các mục trong danh sách */
+    font-size: 16px; /* Kích thước chữ */
+}
+
+.check-icon {
+    color: #1a73e8; /* Màu sắc của biểu tượng check */
+    margin-right: 10px; /* Khoảng cách giữa biểu tượng check và nội dung */
+    font-size: 20px; /* Kích thước biểu tượng */
+}
+.sign-up{
+    background-color: #ff4d4d; /* Màu nền đỏ của nút */
+    color: white; /* Màu chữ trắng */
+    padding: 10px 20px; /* Khoảng cách bên trong của nút */
+    border: none; /* Loại bỏ viền của nút */
+    border-radius: 5px; /* Bo tròn các góc của nút */
+    font-size: 16px; /* Kích thước chữ */
+    cursor: pointer; /* Thay đổi con trỏ thành pointer khi rê chuột lên nút */
+    transition: background-color 0.3s ease; /* Hiệu ứng chuyển màu nền khi hover */
+    display: flex;
+    justify-content: center;
+
+    }
+.price-basic{
+    padding: 80px;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+.price-premium{
+    padding: 80px;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+.header-price{
+    text-align: center;
+}
+.price-trial{
+    display: flex;
+    justify-content: center;
+}
+.title {
+    text-align: center;
+}
+.button-sgn{
+    display: flex;
+    justify-content: center;
+}

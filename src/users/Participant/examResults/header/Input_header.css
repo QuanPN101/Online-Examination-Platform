@@ -1,0 +1,29 @@
+.input_header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 50px;
+    border: 1px solid #D1D1D1;
+    border-radius: 7px;
+    background-color: white;    
+    
+}
+.input_header input{
+    font-size: 14px;
+    width: 90%;
+    padding: 5px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    font-family: 'Numans', sans-serif;
+}
+.input_header input::placeholder{
+    color: rgba(130, 117, 117, 1);
+    opacity: 1;
+}
+.input_header input:focus{
+    outline: none;
+    /* outline-offset: 1px; */
+}

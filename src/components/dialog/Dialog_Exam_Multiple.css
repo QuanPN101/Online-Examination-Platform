@@ -1,0 +1,91 @@
+.dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+  
+  .dialog {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 600px;
+  }
+  
+  .dialog h2 {
+    margin-top: 0;
+  }
+  
+  .dialog label {
+    display: flex;
+    margin-bottom: 10px;
+  }
+  
+  .dialog input[type="text"] {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+  }
+  
+  .answer-option {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between; 
+    width: 100%;
+  }
+  
+  .answer-option input[type="radio"] {
+    margin-left: 10px;
+  }
+  
+  .dialog-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+  
+  .dialog-buttons button {
+    padding: 8px 16px;
+    cursor: pointer;
+  }
+  .btn_luu{
+    border: none; 
+    border-radius: 10px;
+    background-color: rgb(0, 149, 255);
+    color: white;
+    font-size: 14px;
+  }
+  .btn_huy{
+    border: none;
+    border-radius: 10px;
+    background-color: #D1D1D1;
+    color: black;
+    font-size: 14px;
+  }
+  .input_dapan{
+    background-color: #EEEEEE;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 16px;
+    color: #000000;
+  }
+  .input_cauhoi{
+    background-color: #EEEEEE;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 16px;
+    color: #000000;
+    width: 100%;
+  }

@@ -1,0 +1,32 @@
+
+.head-h2{
+    margin-left: 200px;
+}
+.table-input-1{
+    margin-top: 30px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    border-radius: 30px;
+}
+.icon-input{
+    width: 250px;
+    float: right;
+    margin-right: 80px;
+    margin-top: 20px;
+}
+.icon-1-input{
+    color: rgba(126, 126, 126, 1);
+    position: absolute;
+    margin-top: 12px;
+    margin-left: 20px;
+}
+.input_timkiem{
+    text-align: center;
+
+}
+.table-1t{
+   text-align: center;
+}
+.phanPage-1{
+    float: right;
+    margin-right: 80px;
+}

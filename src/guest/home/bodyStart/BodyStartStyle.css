@@ -1,0 +1,47 @@
+.card_start{
+    padding: 0;
+    margin-top: 100px;
+}
+.card-img-right{
+    float: right;
+    margin-right: 100px;
+}
+.card-body-1{
+    margin-left: 100px;
+}
+.card-title-1{
+    color: rgba(44, 56, 120, 1);
+    font-size: 50px;
+    text-align: left;
+    text-shadow: 1px 1px;
+}
+.ul-item-1{
+    text-align: left;
+    padding: 20px;
+    margin: 20px 40px;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.card-text-1{
+    text-align: left;
+    font-size: 25px;
+    font-style: italic;
+    margin-left: 10px;
+}
+.btn-pro-one-1{
+    margin-left: 550px;
+    margin-top: 100px;
+    padding: 15px;
+    border-radius: 10px;
+    font-size:xx-large;
+    background-color: rgb(40, 143, 160);
+    color: white;
+    text-decoration: none;
+    position: absolute;
+
+}
+.btn-pro-one-1:hover{
+    background-color: rgb(24, 108, 122);
+    color: white;
+}

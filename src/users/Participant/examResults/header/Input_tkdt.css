@@ -1,0 +1,28 @@
+.input_timkiemdethi{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    height: 50px;
+    background-color: rgba(225, 225, 225, 1);
+    border-radius: 7px;
+    gap: 10px;
+    
+}
+.input_timkiemdethi input{
+    font-size: 14px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 2px;
+    background-color: rgba(225, 225, 225, 1);
+    font-family: 'Numans', sans-serif;
+    margin-left: 10px;
+}
+.input_timkiemdethi input:focus{
+    outline: 1px solid rgba(225, 225, 225, 1);
+}
+.img_search{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}

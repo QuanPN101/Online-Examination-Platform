@@ -1,0 +1,11 @@
+.Contact-Wrapper{
+    padding: 30px 130px;
+    margin-top: 50px;
+    
+}
+.Contact-Container{
+    display: flex;
+}
+.title span{
+    color: #717171;
+}

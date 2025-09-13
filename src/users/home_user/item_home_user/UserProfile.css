@@ -1,0 +1,103 @@
+.body{
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid rgba(163, 163, 163, 1);
+    justify-content: center;
+    flex: 1;
+    background-color: white;
+}
+.container_p{
+    width: 100%;
+    height: 16%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    padding-top: 0;
+}
+.profile{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+.img_p{
+    display: flex;
+    align-items: center;
+}
+.img_p img{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+.hvt{
+    font-size: 20px;
+    margin: 0;
+    color: #595959;
+}
+.email{
+    font-size: 13px;
+    margin: 0;
+    color: #A09999;
+}
+.btn_luu{
+    width: 80px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid white;
+    background-color: #1B8FF4;
+    color: white;
+    font-size: 16px;
+    padding: 0;
+}
+.btn-luu:hover{
+    background-color: #0d77d3;
+}
+.main{
+    display: flex;
+    flex-direction: row;
+    height: 50%;
+    margin-top: 5px;
+}
+.h1_p{
+    display: block;
+    color: #DD5B57;
+    font-size: 30px;
+    font-weight: bold;
+    height: 50%;
+    margin: 0;
+}
+
+.container_infor{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.in4_left{
+    width: 50%;
+}
+.in4_right{
+    width: 50%;
+}
+.delete_account input{
+    background-color: red;
+}
+.change_password input{
+    background-color: rgb(124, 237, 124);
+}
+.link_dangxuat{
+    margin-top: 20px;
+    border-radius: 10px;
+    float: right;
+    color: red;
+    background-color: rgb(235, 205, 205);
+    margin-right: 300px;
+}
+.link_dangxuat:hover{
+    background-color:  rgb(222, 193, 193);
+    color: rgb(206, 5, 5);
+}
